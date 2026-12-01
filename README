@@ -1,0 +1,8 @@
+--Music App--
+
+-Uses small amount of RAM
+
+1.0 - Release, similar to the original Music App
+1.1 - Large UI, new TimePassed variable
+1.1.1 - Bitmap UI for better compatibility, removed all scratch variables and lists from view, fixed loop and volume
+1.1.2 - Removed preloaded songs, added upload button
